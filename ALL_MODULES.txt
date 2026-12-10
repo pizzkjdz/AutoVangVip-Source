@@ -1,433 +1,448 @@
-C:\Users\Admin\Desktop\TESST BOOOM\output_9146020\PYZ.pyz_extract\boomauto>powershell -NoProfile -Command "$a=Get-Content 'ALL_MODULES.txt'; $a[15890..16080]; $a[16400..16640]"
-135           RESUME                   0
+C:\Users\Admin\Desktop\TESST BOOOM\output_9146020\PYZ.pyz_extract\boomauto>powershell -NoProfile -Command "$a=Get-Content 'ALL_MODULES.txt'; $a[16890..17090]; $a[15550..15795]"
+ 265           LOAD_FAST_BORROW_LOAD_FAST_BORROW 64 (on_update, self)
+               STORE_ATTR               5 (on_update)
+
+ 266           LOAD_GLOBAL             12 (threading)
+               LOAD_ATTR               14 (Event)
+               PUSH_NULL
+               CALL                     0
+               LOAD_FAST_BORROW         0 (self)
+               STORE_ATTR               8 (stop_event)
+
+ 267           LOAD_COMMON_CONSTANT     8 ('')
+               LOAD_FAST_BORROW         0 (self)
+               STORE_ATTR               9 (reason)
+               LOAD_COMMON_CONSTANT     7 (None)
+               RETURN_VALUE
+
+Disassembly of <code object valid at 0x00000165C3F52C10, file "boomauto\license.py", line 269>:
+269           RESUME                   0
+
+270           LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR                0 (reason)
+              TO_BOOL
+              UNARY_NOT
+              COPY                     1
+              TO_BOOL
+              POP_JUMP_IF_FALSE       75 (to L1)
+              NOT_TAKEN
+              POP_TOP
+              LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR                2 (result)
+              LOAD_ATTR                4 (ok)
+              COPY                     1
+              TO_BOOL
+              POP_JUMP_IF_FALSE       45 (to L1)
+              NOT_TAKEN
+              POP_TOP
+              LOAD_GLOBAL              6 (time)
+              LOAD_ATTR                8 (monotonic)
+              PUSH_NULL
+              CALL                     0
+              LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR                2 (result)
+              LOAD_ATTR               10 (valid_until)
+              COMPARE_OP               2 (<)
+      L1:     RETURN_VALUE
+
+Disassembly of <code object run at 0x00000165C431C500, file "boomauto\license.py", line 272>:
+ 272            RESUME                   0
+
+ 274    L1:     LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR                0 (stop_event)
+                LOAD_ATTR                3 (wait + NULL|self)
+                LOAD_GLOBAL              5 (max + NULL)
+                LOAD_CONST               0 (1.0)
+                LOAD_GLOBAL              7 (min + NULL)
+                LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR                8 (result)
+                LOAD_ATTR               10 (recheck)
+                LOAD_SMALL_INT          60
+
+ 275            LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR                8 (result)
+                LOAD_ATTR               12 (valid_until)
+                LOAD_GLOBAL             14 (time)
+                LOAD_ATTR               16 (monotonic)
+                PUSH_NULL
+                CALL                     0
+                BINARY_OP               10 (-)
+                LOAD_SMALL_INT           1
+                BINARY_OP                0 (+)
+
+ 274            CALL                     3
+                CALL                     2
+                CALL                     1
+                TO_BOOL
+                EXTENDED_ARG             1
+                POP_JUMP_IF_TRUE       344 (to L10)
+                NOT_TAKEN
+
+ 276            LOAD_GLOBAL             14 (time)
+                LOAD_ATTR               16 (monotonic)
+                PUSH_NULL
+                CALL                     0
+                LOAD_GLOBAL             19 (getattr + NULL)
+                LOAD_FAST_BORROW         0 (self)
+                LOAD_CONST               1 ('_last')
+                LOAD_SMALL_INT           0
+                CALL                     3
+                BINARY_OP               10 (-)
+                LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR                8 (result)
+                LOAD_ATTR               10 (recheck)
+                COMPARE_OP              18 (bool(<))
+                POP_JUMP_IF_FALSE       25 (to L2)
+                NOT_TAKEN
+                LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR               21 (valid + NULL|self)
+                CALL                     0
+                TO_BOOL
+                POP_JUMP_IF_FALSE        3 (to L2)
+                NOT_TAKEN
+
+ 277            JUMP_BACKWARD          216 (to L1)
+
+ 278    L2:     LOAD_GLOBAL             14 (time)
+                LOAD_ATTR               16 (monotonic)
+                PUSH_NULL
+                CALL                     0
+                LOAD_FAST_BORROW         0 (self)
+                STORE_ATTR              11 (_last)
+
+ 279            NOP
+
+ 280    L3:     LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR               24 (client)
+                LOAD_ATTR               27 (check + NULL|self)
+                LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR                8 (result)
+                LOAD_ATTR               28 (key)
+                CALL                     1
+                STORE_FAST               1 (r)
+
+ 281            LOAD_FAST_BORROW         1 (r)
+                LOAD_ATTR               30 (ok)
+                TO_BOOL
+                POP_JUMP_IF_FALSE       45 (to L5)
+                NOT_TAKEN
+
+ 282            LOAD_FAST_BORROW_LOAD_FAST_BORROW 16 (r, self)
+                STORE_ATTR               4 (result)
+
+ 283            LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR               32 (on_update)
+                TO_BOOL
+                POP_JUMP_IF_FALSE       18 (to L4)
+                NOT_TAKEN
+
+ 284            LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR               33 (on_update + NULL|self)
+                LOAD_FAST_BORROW         1 (r)
+                CALL                     1
+                POP_TOP
+
+ 285    L4:     EXTENDED_ARG             1
+                JUMP_BACKWARD          352 (to L1)
+
+ 286    L5:     LOAD_FAST_BORROW         1 (r)
+                LOAD_ATTR               34 (code)
+                LOAD_GLOBAL             36 (FATAL)
+                CONTAINS_OP              0 (in)
+                POP_JUMP_IF_FALSE       30 (to L7)
+                NOT_TAKEN
+
+ 287            LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR               39 (_fail + NULL|self)
+                LOAD_FAST_BORROW         1 (r)
+                LOAD_ATTR               40 (msg)
+                CALL                     1
+                POP_TOP
+
+ 288    L6:     LOAD_COMMON_CONSTANT     7 (None)
+                RETURN_VALUE
+
+ 286    L7:     NOP
+
+ 291    L8:     LOAD_GLOBAL             14 (time)
+                LOAD_ATTR               16 (monotonic)
+                PUSH_NULL
+                CALL                     0
+                LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR                8 (result)
+                LOAD_ATTR               12 (valid_until)
+                COMPARE_OP             188 (bool(>=))
+                POP_JUMP_IF_TRUE         4 (to L9)
+                NOT_TAKEN
+                EXTENDED_ARG             1
+                JUMP_BACKWARD          452 (to L1)
+
+ 292    L9:     LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR               39 (_fail + NULL|self)
+                LOAD_CONST               2 ('Không kiểm tra được key quá lâu (mất kết nối máy chủ key) hoặc key đã hết hạn.')
+                CALL                     1
+                POP_TOP
+
+ 293            LOAD_COMMON_CONSTANT     7 (None)
+                RETURN_VALUE
+
+ 274   L10:     LOAD_COMMON_CONSTANT     7 (None)
+                RETURN_VALUE
+
+  --   L11:     PUSH_EXC_INFO
+
+ 289            LOAD_GLOBAL             42 (LicenseError)
+                CHECK_EXC_MATCH
+                POP_JUMP_IF_FALSE        4 (to L13)
+                NOT_TAKEN
+                POP_TOP
+
+ 290   L12:     POP_EXCEPT
+                JUMP_BACKWARD_NO_INTERRUPT 83 (to L8)
+
+Disassembly of <code object Result at 0x00000165C4240930, file "boomauto\license.py", line 96>:
+ 96           RESUME                   0
               LOAD_NAME                0 (__name__)
               STORE_NAME               1 (__module__)
-              LOAD_CONST               0 ('LicenseClient')
+              LOAD_CONST               0 ('Result')
               STORE_NAME               2 (__qualname__)
-              LOAD_SMALL_INT         135
+              LOAD_SMALL_INT          96
               STORE_NAME               3 (__firstlineno__)
 
-136           LOAD_CONST              11 ((None, None, None, 10, 'BoomAutoClaude', ''))
-              LOAD_CONST               1 (<code object __init__ at 0x00000165C431B9A0, file "boomauto\license.py", line 136>)
+ 97           LOAD_CONST               1 (<code object __init__ at 0x00000165C4460970, file "boomauto\license.py", line 97>)
               MAKE_FUNCTION
-              SET_FUNCTION_ATTRIBUTE   1 (defaults)
               STORE_NAME               4 (__init__)
 
-144           LOAD_CONST               2 (<code object _connect at 0x00000165C43195A0, file "boomauto\license.py", line 144>)
+113           LOAD_CONST               2 (<code object left at 0x00000165C3F82BF0, file "boomauto\license.py", line 113>)
               MAKE_FUNCTION
-              STORE_NAME               5 (_connect)
+              STORE_NAME               5 (left)
 
-162           LOAD_CONST              12 ((None, None))
-              LOAD_CONST               3 (<code object download at 0x00000165C4359D80, file "boomauto\license.py", line 162>)
+119           LOAD_CONST               3 (<code object describe at 0x00000165C4321670, file "boomauto\license.py", line 119>)
               MAKE_FUNCTION
-              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-              STORE_NAME               6 (download)
-
-198           LOAD_CONST              12 ((None, None))
-              LOAD_CONST               4 (<code object _call at 0x00000165C4344140, file "boomauto\license.py", line 198>)
-              MAKE_FUNCTION
-              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-              STORE_NAME               7 (_call)
-
-226           LOAD_CONST               5 (<code object _post at 0x00000165C43199E0, file "boomauto\license.py", line 226>)
-              MAKE_FUNCTION
-              STORE_NAME               8 (_post)
-
-237           LOAD_CONST               6 (<code object update_info at 0x00000165C3F87480, file "boomauto\license.py", line 237>)
-              MAKE_FUNCTION
-              STORE_NAME               9 (update_info)
-
-246           LOAD_CONST               7 (<code object check at 0x00000165C41D9570, file "boomauto\license.py", line 246>)
-              MAKE_FUNCTION
-              STORE_NAME              10 (check)
-
-249           LOAD_CONST               8 (<code object trial at 0x00000165C4240C30, file "boomauto\license.py", line 249>)
-              MAKE_FUNCTION
-              STORE_NAME              11 (trial)
-
-252           LOAD_CONST               9 (<code object info at 0x00000165C41D8F30, file "boomauto\license.py", line 252>)
-              MAKE_FUNCTION
-              STORE_NAME              12 (info)
-              LOAD_CONST              10 (('app', 'pin', 'pub', 'server', 'timeout', 'ver'))
-              STORE_NAME              13 (__static_attributes__)
+              STORE_NAME               6 (describe)
+              LOAD_CONST               4 (('code', 'expires', 'fresh', 'key', 'kind', 'msg', 'ok', 'recheck', 'server_now', 't_mono', 'valid_until'))
+              STORE_NAME               7 (__static_attributes__)
               LOAD_COMMON_CONSTANT     7 (None)
               RETURN_VALUE
 
-Disassembly of <code object __init__ at 0x00000165C431B9A0, file "boomauto\license.py", line 136>:
-136           RESUME                   0
+Disassembly of <code object __init__ at 0x00000165C4460970, file "boomauto\license.py", line 97>:
+ 97           RESUME                   0
 
-137           LOAD_FAST                1 (server)
-              COPY                     1
-              TO_BOOL
-              POP_JUMP_IF_TRUE        17 (to L1)
-              NOT_TAKEN
-              POP_TOP
-              LOAD_GLOBAL              0 (LC)
-              LOAD_ATTR                2 (SERVER)
-      L1:     LOAD_FAST_BORROW         0 (self)
-              STORE_ATTR               2 (server)
-
-138           LOAD_GLOBAL              6 (bytes)
-              LOAD_ATTR                9 (fromhex + NULL|self)
-              LOAD_FAST                2 (pubkey_hex)
-              COPY                     1
-              TO_BOOL
-              POP_JUMP_IF_TRUE        17 (to L2)
-              NOT_TAKEN
-              POP_TOP
-              LOAD_GLOBAL              0 (LC)
-              LOAD_ATTR               10 (PUBKEY)
-      L2:     CALL                     1
+ 98           LOAD_GLOBAL              1 (bool + NULL)
+              LOAD_FAST_BORROW         1 (p)
+              LOAD_ATTR                3 (get + NULL|self)
+              LOAD_CONST               0 ('ok')
+              CALL                     1
+              CALL                     1
               LOAD_FAST_BORROW         0 (self)
-              STORE_ATTR               6 (pub)
+              STORE_ATTR               2 (ok)
 
-139           LOAD_FAST                3 (cert_sha256)
-              COPY                     1
-              TO_BOOL
-              POP_JUMP_IF_TRUE        17 (to L3)
-              NOT_TAKEN
-              POP_TOP
-              LOAD_GLOBAL              0 (LC)
-              LOAD_ATTR               14 (CERT_SHA256)
-      L3:     LOAD_ATTR               17 (lower + NULL|self)
-              CALL                     0
-              LOAD_ATTR               19 (replace + NULL|self)
-              LOAD_CONST               0 (':')
+ 99           LOAD_FAST_BORROW         1 (p)
+              LOAD_ATTR                3 (get + NULL|self)
+              LOAD_CONST               1 ('code')
               LOAD_COMMON_CONSTANT     8 ('')
               CALL                     2
               LOAD_FAST_BORROW         0 (self)
-              STORE_ATTR              10 (pin)
+              STORE_ATTR               3 (code)
 
-140           LOAD_FAST_BORROW_LOAD_FAST_BORROW 64 (timeout, self)
-              STORE_ATTR              11 (timeout)
+100           LOAD_FAST_BORROW         1 (p)
+              LOAD_ATTR                3 (get + NULL|self)
+              LOAD_CONST               2 ('msg')
+              LOAD_COMMON_CONSTANT     8 ('')
+              CALL                     2
+              LOAD_FAST_BORROW         0 (self)
+              STORE_ATTR               4 (msg)
 
-141           LOAD_FAST_BORROW_LOAD_FAST_BORROW 80 (app, self)
-              STORE_ATTR              12 (app)
+101           LOAD_FAST_BORROW         1 (p)
+              LOAD_ATTR                3 (get + NULL|self)
+              LOAD_CONST               3 ('key')
+              LOAD_COMMON_CONSTANT     8 ('')
+              CALL                     2
+              LOAD_FAST_BORROW         0 (self)
+              STORE_ATTR               5 (key)
 
-142           LOAD_FAST_BORROW_LOAD_FAST_BORROW 96 (ver, self)
-              STORE_ATTR              13 (ver)
+102           LOAD_FAST_BORROW         1 (p)
+              LOAD_ATTR                3 (get + NULL|self)
+              LOAD_CONST               4 ('kind')
+              LOAD_COMMON_CONSTANT     8 ('')
+              CALL                     2
+              LOAD_FAST_BORROW         0 (self)
+              STORE_ATTR               6 (kind)
+
+103           LOAD_FAST_BORROW         1 (p)
+              LOAD_ATTR                3 (get + NULL|self)
+              LOAD_CONST               5 ('expires')
+              CALL                     1
+              LOAD_FAST_BORROW         0 (self)
+              STORE_ATTR               7 (expires)
+
+104           LOAD_GLOBAL             17 (float + NULL)
+              LOAD_FAST_BORROW         1 (p)
+              LOAD_ATTR                3 (get + NULL|self)
+              LOAD_CONST               6 ('now')
+              CALL                     1
+              COPY                     1
+              TO_BOOL
+              POP_JUMP_IF_TRUE         3 (to L1)
+              NOT_TAKEN
+              POP_TOP
+              LOAD_SMALL_INT           0
+      L1:     CALL                     1
+              LOAD_FAST_BORROW         0 (self)
+              STORE_ATTR               9 (server_now)
+
+105           LOAD_GLOBAL             21 (max + NULL)
+              LOAD_SMALL_INT          30
+              LOAD_GLOBAL             23 (int + NULL)
+              LOAD_FAST_BORROW         1 (p)
+              LOAD_ATTR                3 (get + NULL|self)
+              LOAD_CONST               7 ('recheck')
+              CALL                     1
+              COPY                     1
+              TO_BOOL
+              POP_JUMP_IF_TRUE         3 (to L2)
+              NOT_TAKEN
+              POP_TOP
+              LOAD_CONST               8 (300)
+      L2:     CALL                     1
+              CALL                     2
+              LOAD_FAST_BORROW         0 (self)
+              STORE_ATTR              12 (recheck)
+
+106           LOAD_GLOBAL              1 (bool + NULL)
+              LOAD_FAST_BORROW         1 (p)
+              LOAD_ATTR                3 (get + NULL|self)
+              LOAD_CONST               9 ('fresh')
+              CALL                     1
+              CALL                     1
+              LOAD_FAST_BORROW         0 (self)
+              STORE_ATTR              13 (fresh)
+
+107           LOAD_FAST_BORROW_LOAD_FAST_BORROW 32 (t_mono, self)
+              STORE_ATTR              14 (t_mono)
+
+108           LOAD_GLOBAL             21 (max + NULL)
+              LOAD_SMALL_INT          60
+              LOAD_GLOBAL             23 (int + NULL)
+              LOAD_FAST_BORROW         1 (p)
+              LOAD_ATTR                3 (get + NULL|self)
+              LOAD_CONST              10 ('ttl')
+              CALL                     1
+              COPY                     1
+              TO_BOOL
+              POP_JUMP_IF_TRUE         3 (to L3)
+              NOT_TAKEN
+              POP_TOP
+              LOAD_CONST              11 (1800)
+      L3:     CALL                     1
+              CALL                     2
+              STORE_FAST               3 (ttl)
+
+109           LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR               14 (expires)
+              TO_BOOL
+              POP_JUMP_IF_FALSE       59 (to L4)
+              NOT_TAKEN
+
+110           LOAD_GLOBAL             31 (min + NULL)
+              LOAD_FAST_BORROW         3 (ttl)
+              LOAD_GLOBAL             21 (max + NULL)
+              LOAD_CONST              12 (0.0)
+              LOAD_GLOBAL             17 (float + NULL)
+              LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR               14 (expires)
+              CALL                     1
+              LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR               18 (server_now)
+              BINARY_OP               10 (-)
+              CALL                     2
+              CALL                     2
+              STORE_FAST               3 (ttl)
+
+111   L4:     LOAD_FAST_BORROW_LOAD_FAST_BORROW 35 (t_mono, ttl)
+              BINARY_OP                0 (+)
+              LOAD_FAST_BORROW         0 (self)
+              STORE_ATTR              16 (valid_until)
               LOAD_COMMON_CONSTANT     7 (None)
               RETURN_VALUE
 
-Disassembly of <code object _connect at 0x00000165C43195A0, file "boomauto\license.py", line 144>:
- 144            RESUME                   0
+Disassembly of <code object left at 0x00000165C3F82BF0, file "boomauto\license.py", line 113>:
+113           RESUME                   0
 
- 145            LOAD_GLOBAL              0 (urllib)
-                LOAD_ATTR                2 (parse)
-                LOAD_ATTR                5 (urlsplit + NULL|self)
-                LOAD_FAST_BORROW         0 (self)
-                LOAD_ATTR                6 (server)
-                CALL                     1
-                STORE_FAST               1 (u)
+115           LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR                0 (expires)
+              TO_BOOL
+              POP_JUMP_IF_TRUE         3 (to L1)
+              NOT_TAKEN
 
- 146            LOAD_GLOBAL              8 (ssl)
-                LOAD_ATTR               10 (SSLContext)
-                PUSH_NULL
-                LOAD_GLOBAL              8 (ssl)
-                LOAD_ATTR               12 (PROTOCOL_TLS_CLIENT)
-                CALL                     1
-                STORE_FAST               2 (ctx)
+116           LOAD_COMMON_CONSTANT     7 (None)
+              RETURN_VALUE
 
- 147            LOAD_COMMON_CONSTANT    10 (False)
-                LOAD_FAST_BORROW         2 (ctx)
-                STORE_ATTR               7 (check_hostname)
+117   L1:     LOAD_GLOBAL              3 (max + NULL)
+              LOAD_CONST               1 (0.0)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR                0 (expires)
+              CALL                     1
+              LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR                6 (server_now)
+              BINARY_OP               10 (-)
+              LOAD_GLOBAL              8 (time)
+              LOAD_ATTR               10 (monotonic)
+              PUSH_NULL
+              CALL                     0
+              LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR               12 (t_mono)
+              BINARY_OP               10 (-)
+              BINARY_OP               10 (-)
+              CALL                     2
+              RETURN_VALUE
 
- 148            LOAD_GLOBAL              8 (ssl)
-                LOAD_ATTR               16 (CERT_NONE)
-                LOAD_FAST_BORROW         2 (ctx)
-                STORE_ATTR               9 (verify_mode)
+Disassembly of <code object describe at 0x00000165C4321670, file "boomauto\license.py", line 119>:
+119           RESUME                   0
 
- 149            LOAD_GLOBAL              8 (ssl)
-                LOAD_ATTR               20 (TLSVersion)
-                LOAD_ATTR               22 (TLSv1_2)
-                LOAD_FAST_BORROW         2 (ctx)
-                STORE_ATTR              12 (minimum_version)
+120           LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR                0 (ok)
+              TO_BOOL
+              POP_JUMP_IF_TRUE        13 (to L1)
+              NOT_TAKEN
 
- 150            LOAD_GLOBAL             26 (http)
-                LOAD_ATTR               28 (client)
-                LOAD_ATTR               31 (HTTPSConnection + NULL|self)
-                LOAD_FAST_BORROW         1 (u)
-                LOAD_ATTR               32 (hostname)
-                LOAD_FAST_BORROW         1 (u)
-                LOAD_ATTR               34 (port)
-                COPY                     1
-                TO_BOOL
-                POP_JUMP_IF_TRUE         3 (to L1)
-                NOT_TAKEN
-                POP_TOP
-                LOAD_CONST               1 (443)
-        L1:     LOAD_FAST_BORROW         0 (self)
-                LOAD_ATTR               36 (timeout)
-                LOAD_FAST_BORROW         2 (ctx)
-                LOAD_CONST               2 (('timeout', 'context'))
-                CALL_KW                  4
-                STORE_FAST               3 (conn)
+121           LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR                2 (msg)
+              RETURN_VALUE
 
- 151            NOP
+122   L1:     LOAD_CONST               0 ('trial')
+              LOAD_CONST               1 ('Dùng thử')
+              LOAD_CONST               2 ('timed')
+              LOAD_CONST               3 ('Có thời hạn')
+              LOAD_CONST               4 ('perm')
+              LOAD_CONST               5 ('Vĩnh viễn')
+              BUILD_MAP                3
+              LOAD_ATTR                5 (get + NULL|self)
+              LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR                6 (kind)
+              LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR                6 (kind)
+              CALL                     2
+              STORE_FAST               1 (kind)
 
- 152    L2:     LOAD_FAST_BORROW         3 (conn)
-                LOAD_ATTR               39 (connect + NULL|self)
-                CALL                     0
-                POP_TOP
+123           LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR                6 (kind)
+              LOAD_CONST               4 ('perm')
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_TRUE        19 (to L2)
+              NOT_TAKEN
+              LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR                8 (expires)
+              TO_BOOL
+              POP_JUMP_IF_TRUE         4 (to L3)
+              NOT_TAKEN
 
- 156    L3:     LOAD_FAST_BORROW         3 (conn)
-                LOAD_ATTR               52 (sock)
-                LOAD_ATTR               55 (getpeercert + NULL|self)
-                LOAD_COMMON_CONSTANT     9 (True)
-                LOAD_CONST               5 (('binary_form',))
-                CALL_KW                  1
-                STORE_FAST               5 (der)
+124   L2:     LOAD_FAST_BORROW         1 (kind)
+              FORMAT_SIMPLE
+              RETURN_VALUE
 
- 157            LOAD_FAST_BORROW         5 (der)
-                TO_BOOL
-                POP_JUMP_IF_FALSE       52 (to L4)
-                NOT_TAKEN
-                LOAD_GLOBAL             56 (hashlib)
-                LOAD_ATTR               58 (sha256)
-                PUSH_NULL
-                LOAD_FAST_BORROW         5 (der)
-                CALL                     1
-                LOAD_ATTR               61 (hexdigest + NULL|self)
-                CALL                     0
-                LOAD_FAST_BORROW         0 (self)
-  L2 to L4 -> L29 [0]
-  L4 to L6 -> L25 [2] lasti
-  L7 to L8 -> L20 [2]
-  L8 to L12 -> L25 [2] lasti
-  L12 to L13 -> L29 [0]
-  L15 to L16 -> L19 [1] lasti
-  L16 to L17 -> L17 [1] lasti
-  L17 to L19 -> L19 [1] lasti
-  L19 to L20 -> L29 [0]
-  L20 to L21 -> L24 [3] lasti
-  L21 to L22 -> L22 [3] lasti
-  L22 to L24 -> L24 [3] lasti
-  L24 to L25 -> L25 [2] lasti
-  L25 to L27 -> L28 [4] lasti
-  L27 to L29 -> L29 [0]
-  L29 to L30 -> L30 [1] lasti
-
-Disassembly of <code object _call at 0x00000165C4344140, file "boomauto\license.py", line 198>:
- 198            RESUME                   0
-
- 199            LOAD_FAST_BORROW         0 (self)
-                LOAD_ATTR                1 (_connect + NULL|self)
-                CALL                     0
-                STORE_FAST               5 (conn)
-
- 200            NOP
-
- 201    L1:     LOAD_FAST_BORROW         3 (body)
-                POP_JUMP_IF_NONE        38 (to L2)
-                NOT_TAKEN
-                LOAD_GLOBAL              2 (json)
-                LOAD_ATTR                4 (dumps)
-                PUSH_NULL
-                LOAD_FAST_BORROW         3 (body)
-                CALL                     1
-                LOAD_ATTR                7 (encode + NULL|self)
-                LOAD_CONST               1 ('utf-8')
-                CALL                     1
-                JUMP_FORWARD             1 (to L3)
-        L2:     LOAD_COMMON_CONSTANT     7 (None)
-        L3:     STORE_FAST               6 (data)
-
- 202            LOAD_FAST_BORROW         6 (data)
-                TO_BOOL
-                POP_JUMP_IF_FALSE        5 (to L4)
-                NOT_TAKEN
-                LOAD_CONST               2 ('Content-Type')
-                LOAD_CONST               3 ('application/json')
-                BUILD_MAP                1
-                JUMP_FORWARD             1 (to L5)
-        L4:     BUILD_MAP                0
-        L5:     STORE_FAST               7 (headers)
-
- 203    L6:     NOP
-
- 204    L7:     LOAD_FAST_BORROW         5 (conn)
-                LOAD_ATTR                9 (request + NULL|self)
-                LOAD_FAST_BORROW_LOAD_FAST_BORROW 18 (method, path)
-                LOAD_FAST_BORROW_LOAD_FAST_BORROW 103 (data, headers)
-                LOAD_CONST               4 (('body', 'headers'))
-                CALL_KW                  4
-                POP_TOP
-
- 205            LOAD_FAST_BORROW         5 (conn)
-                LOAD_ATTR               11 (getresponse + NULL|self)
-                CALL                     0
-                STORE_FAST               8 (resp)
-
- 206            LOAD_FAST_BORROW         8 (resp)
-                LOAD_ATTR               13 (read + NULL|self)
-                LOAD_CONST               5 (65536)
-                CALL                     1
-                STORE_FAST               9 (raw)
-        L8:     NOP
-
- 210            LOAD_FAST_BORROW         5 (conn)
-                LOAD_ATTR               29 (close + NULL|self)
-                CALL                     0
-                POP_TOP
-
- 211            LOAD_FAST_BORROW         8 (resp)
-                LOAD_ATTR               30 (status)
-                LOAD_CONST               8 (429)
-                COMPARE_OP              88 (bool(==))
-                POP_JUMP_IF_FALSE       12 (to L9)
-                NOT_TAKEN
-
- 212            LOAD_GLOBAL             23 (LicenseError + NULL)
-                LOAD_CONST               9 ('Máy chủ key đang bận, thử lại sau.')
-                CALL                     1
-                RAISE_VARARGS            1
-
- 213    L9:     NOP
-
- 214   L10:     LOAD_GLOBAL              2 (json)
-                LOAD_ATTR               32 (loads)
-                PUSH_NULL
-                LOAD_FAST_BORROW         9 (raw)
-                CALL                     1
-                STORE_FAST              11 (env)
-
- 215            LOAD_GLOBAL             34 (base64)
-                LOAD_ATTR               36 (b64decode)
-                PUSH_NULL
-                LOAD_FAST_BORROW        11 (env)
-                LOAD_CONST              10 ('p')
-                BINARY_OP               26 ([])
-                CALL                     1
-                STORE_FAST              12 (payload)
-
- 216            LOAD_GLOBAL             34 (base64)
-                LOAD_ATTR               36 (b64decode)
-                PUSH_NULL
-                LOAD_FAST_BORROW        11 (env)
-                LOAD_CONST              11 ('s')
-                BINARY_OP               26 ([])
-                CALL                     1
-                STORE_FAST              13 (sig)
-
- 219   L11:     LOAD_GLOBAL             40 (ed25519)
-                LOAD_ATTR               42 (verify)
-                PUSH_NULL
-                LOAD_FAST_BORROW         0 (self)
-                LOAD_ATTR               44 (pub)
-                LOAD_FAST_BORROW_LOAD_FAST_BORROW 205 (payload, sig)
-                CALL                     3
-                TO_BOOL
-                POP_JUMP_IF_TRUE        12 (to L12)
-                NOT_TAKEN
-
- 220            LOAD_GLOBAL             23 (LicenseError + NULL)
-                LOAD_CONST              13 ('Chữ ký phản hồi không hợp lệ - có thể kết nối bị giả mạo.')
-                CALL                     1
-                RAISE_VARARGS            1
-
- 221   L12:     LOAD_GLOBAL              2 (json)
-                LOAD_ATTR               32 (loads)
-                PUSH_NULL
-                LOAD_FAST_BORROW        12 (payload)
-                CALL                     1
-                STORE_FAST              14 (p)
-
- 222            LOAD_FAST_BORROW         4 (nonce)
-                POP_JUMP_IF_NONE        34 (to L13)
-                NOT_TAKEN
-                LOAD_FAST_BORROW        14 (p)
-                LOAD_ATTR               47 (get + NULL|self)
-                LOAD_CONST              14 ('nonce')
-                CALL                     1
-                LOAD_FAST_BORROW         4 (nonce)
-                COMPARE_OP             119 (bool(!=))
-                POP_JUMP_IF_FALSE       12 (to L13)
-                NOT_TAKEN
-
- 223            LOAD_GLOBAL             23 (LicenseError + NULL)
-                LOAD_CONST              15 ('Phản hồi máy chủ key không khớp yêu cầu (nonce).')
-                CALL                     1
-                RAISE_VARARGS            1
-
- 224   L13:     LOAD_FAST_BORROW        14 (p)
-                RETURN_VALUE
-
-  --   L14:     PUSH_EXC_INFO
-
- 207            LOAD_GLOBAL             14 (OSError)
-                LOAD_GLOBAL             16 (http)
-                LOAD_ATTR               18 (client)
-                LOAD_ATTR               20 (HTTPException)
-                BUILD_TUPLE              2
-                CHECK_EXC_MATCH
-                POP_JUMP_IF_FALSE       41 (to L17)
-                NOT_TAKEN
-                STORE_FAST              10 (e)
-
- 208   L15:     LOAD_GLOBAL             23 (LicenseError + NULL)
-                LOAD_CONST               6 ('Mất kết nối máy chủ key (')
-                LOAD_FAST               10 (e)
-                LOAD_ATTR               24 (__class__)
-                LOAD_ATTR               26 (__name__)
-                FORMAT_SIMPLE
-                LOAD_CONST               7 (').')
-                BUILD_STRING             3
-                CALL                     1
-                RAISE_VARARGS            1
-
-  --   L16:     LOAD_COMMON_CONSTANT     7 (None)
-                STORE_FAST              10 (e)
-                DELETE_FAST             10 (e)
-                RERAISE                  1
-
- 207   L17:     RERAISE                  0
-
-  --   L18:     COPY                     3
-                POP_EXCEPT
-                RERAISE                  1
-       L19:     PUSH_EXC_INFO
-
- 210            LOAD_FAST                5 (conn)
-                LOAD_ATTR               29 (close + NULL|self)
-                CALL                     0
-                POP_TOP
-                RERAISE                  0
-
-  --   L20:     COPY                     3
-                POP_EXCEPT
-                RERAISE                  1
-       L21:     PUSH_EXC_INFO
-
- 217            LOAD_GLOBAL             38 (Exception)
-                CHECK_EXC_MATCH
-                POP_JUMP_IF_FALSE       27 (to L22)
-                NOT_TAKEN
-                POP_TOP
-
- 218            LOAD_GLOBAL             23 (LicenseError + NULL)
-                LOAD_CONST              12 ('Phản hồi máy chủ key không hợp lệ (HTTP ')
-                LOAD_FAST                8 (resp)
-                LOAD_ATTR               30 (status)
-                FORMAT_SIMPLE
-                LOAD_CONST               7 (').')
-                BUILD_STRING             3
-                CALL                     1
-                RAISE_VARARGS            1
-
- 217   L22:     RERAISE                  0
-
-  --   L23:     COPY                     3
-                POP_EXCEPT
-                RERAISE                  1
-ExceptionTable:
-  L1 to L6 -> L19 [0]
-  L7 to L8 -> L14 [0]
-  L10 to L11 -> L21 [0]
-  L14 to L15 -> L18 [1] lasti
-  L15 to L16 -> L16 [1] lasti
-  L16 to L18 -> L18 [1] lasti
-  L18 to L19 -> L19 [0]
-  L19 to L20 -> L20 [1] lasti
-  L21 to L23 -> L23 [1] lasti
-
-Disassembly of <code object _post at 0x00000165C43199E0, file "boomauto\license.py", line 226>:
+125   L3:     LOAD_GLOBAL             11 (int + NULL)
+              LOAD_FAST_BORROW         0 (self)
+              LOAD_ATTR               13 (left + NULL|self)
+              CALL                     0
