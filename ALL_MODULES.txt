@@ -1,304 +1,433 @@
-Users\Admin\Desktop\TESST BOOOM\output_9146020\PYZ.pyz_extract\boomauto>findstr /i /n "recheck expires ttl def check def _call def _post update_info" ALL_MODULES.txt
-177:               SET_FUNCTION_ATTRIBUTE   1 (defaults)
-194:               SET_FUNCTION_ATTRIBUTE   1 (defaults)
-1891:              LOAD_CONST               7 (('Outfitter', 'default_rules', 'default_slots', 'merge_rules', 'ITEMS', 'AIB_ITEMS', 'GOLEM_ITEMS'))
-1895:              IMPORT_FROM             22 (default_rules)
-1896:              STORE_NAME              22 (default_rules)
-1897:              IMPORT_FROM             23 (default_slots)
-1898:              STORE_NAME              23 (default_slots)
-2062:              LOAD_NAME               21 (default_rules)
-2063:              LOAD_CONST              29 (('default_factory',))
-2080:              LOAD_NAME               24 (default_slots)
-2081:              LOAD_CONST              29 (('default_factory',))
-2099:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-2223:               SET_FUNCTION_ATTRIBUTE   1 (defaults)
-2253:               SET_FUNCTION_ATTRIBUTE   1 (defaults)
-2620:                CHECK_EXC_MATCH
-2649:                CHECK_EXC_MATCH
-2794:                CHECK_EXC_MATCH
-2807:                CHECK_EXC_MATCH
-2944:               LOAD_CONST               4 (('check_slots', 'only'))
-3095:                STORE_FAST              10 (checked)
-3198:                LOAD_FAST_BORROW        10 (checked)
-3216:                STORE_FAST_STORE_FAST  186 (stocked_at, checked)
-4703:               CHECK_EXC_MATCH
-4749:214           LOAD_CONST               2 (<code object _call_target at 0x000001393E0DE2A0, file "boomauto\control.py", line 214>)
-4751:              STORE_NAME               5 (_call_target)
-4766:              SET_FUNCTION_ATTRIBUTE   2 (kwdefaults)
-4770:              LOAD_CONST               8 (<code object _post at 0x000001393E525090, file "boomauto\control.py", line 302>)
-4772:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-4773:              STORE_NAME               9 (_post)
-4780:              SET_FUNCTION_ATTRIBUTE   2 (kwdefaults)
-4786:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-4796:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-4874:Disassembly of <code object _call_target at 0x000001393E0DE2A0, file "boomauto\control.py", line 214>:
-4880:              LOAD_ATTR                4 (HOOK_CALL)
-4942:                LOAD_ATTR               13 (_call_target + NULL|self)
-5521:                LOAD_ATTR              112 (HOOK_CALL)
-5577:                CHECK_EXC_MATCH
-5693:               LOAD_ATTR               28 (HOOK_CALL)
-5735:               CHECK_EXC_MATCH
-5789:              LOAD_ATTR               11 (_post + NULL|self)
-5797:Disassembly of <code object _post at 0x000001393E525090, file "boomauto\control.py", line 302>:
-6264:              LOAD_ATTR               11 (_post + NULL|self)
-6291:              LOAD_ATTR                1 (_post + NULL|self)
-6479: 382    L5:     LOAD_FAST_CHECK          1 (dx)
-6483:                LOAD_FAST_CHECK          2 (dy)
-6491:                LOAD_FAST_CHECK          2 (dy)
-6525:                CHECK_EXC_MATCH
-6631: 20           LOAD_CONST               4 (<code object _add at 0x00000255DEF0D360, file "boomauto\ed25519.py", line 20>)
-6726:Disassembly of <code object _add at 0x00000255DEF0D360, file "boomauto\ed25519.py", line 20>:
-7048:              LOAD_CONST               1 ('little')
-7069:              LOAD_CONST               1 ('little')
-7138:              LOAD_CONST               3 ('little')
-7176:              LOAD_CONST               0 ('little')
-7283:              LOAD_CONST               1 ('little')
-7358:                LOAD_CONST               3 ('little')
-7399:                CHECK_EXC_MATCH
-7532:  26           LOAD_CONST               8 (<code object default_route at 0x00000250F7037050, file "boomauto\golem.py", line 26>)
-7534:               STORE_NAME              17 (default_route)
-7569:Disassembly of <code object default_route at 0x00000250F7037050, file "boomauto\golem.py", line 26>:
-7638:              LOAD_NAME               13 (default_route)
-7639:              LOAD_CONST              13 (('default_factory',))
-7701:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-7733:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-7743:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-8355:               CHECK_EXC_MATCH
-8413:               CHECK_EXC_MATCH
-9693:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-9745:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-9792:300           LOAD_CONST              13 (<code object check_all at 0x00000268F8932DB0, file "boomauto\gui.py", line 300>)
-9794:              STORE_NAME              16 (check_all)
-9803:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-9813:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-9823:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-9830:428           LOAD_CONST              21 (<code object start_checked at 0x00000268F8CD19B0, file "boomauto\gui.py", line 428>)
-9832:              STORE_NAME              24 (start_checked)
-9834:438           LOAD_CONST              22 (<code object stop_checked at 0x00000268F8932F70, file "boomauto\gui.py", line 438>)
-9836:              STORE_NAME              25 (stop_checked)
-9865:              LOAD_CONST              30 (('app_name', 'bots', 'checked', 'config_path', 'configs', 'default_cfg', 'games', 'guard', 'item_vars', 'items', 'lic_offline', 'lic_online', 'lic_text', 'log_dir', 'logq', 'mode', 'root', 'selected_pid', 'slot_vars', 'status', 'text', 'tree', 'v_autobuy', 'v_autoslot', 'v_create', 'v_gold', 'v_leave', 'v_limit', 'v_mode', 'v_name', 'v_pw', 'v_shield', 'v_springs', 'v_stopmiss'))
-10099:               LOAD_ATTR                8 (trial_check)
-10100:               LOAD_CONST               3 (('on_invalid', 'interval', 'checker'))
-10483:                LOAD_FAST_CHECK          3 (data)
-10485:                LOAD_CONST               2 ('default')
-10489:                STORE_ATTR              11 (default_cfg)
-10502:                LOAD_ATTR               22 (default_cfg)
-10526:                CHECK_EXC_MATCH
-10534:                STORE_ATTR              11 (default_cfg)
-10555: 119           LOAD_CONST               0 ('default')
-10557:               LOAD_ATTR                0 (default_cfg)
-10641:              LOAD_ATTR               10 (default_cfg)
-10712:                LOAD_ATTR               14 (stop_checked)
-10728:                LOAD_ATTR               16 (start_checked)
-10744:                LOAD_ATTR               18 (check_all)
-10773:                STORE_ATTR              12 (checked)
-10775: 141            LOAD_CONST              90 (('check', 'pid', 'account', 'phase', 'status', 'matches'))
-10792: 143            LOAD_CONST              91 ((('check', 'Chọn', 50), ('pid', 'PID', 70), ('account', 'Nhân vật', 220), ('phase', 'Màn hình', 110), ('status', 'Trạng thái auto', 250), ('matches', 'Số trận', 70)))
-10812:                LOAD_CONST              16 ('check')
-10820:                LOAD_CONST              16 ('check')
-11010:                LOAD_ATTR               72 (Checkbutton)
-11145:                LOAD_ATTR               72 (Checkbutton)
-11219:                LOAD_ATTR               72 (Checkbutton)
-11237:                LOAD_ATTR               72 (Checkbutton)
-11255:                LOAD_ATTR               72 (Checkbutton)
-11424:                LOAD_ATTR               72 (Checkbutton)
-11861:                LOAD_ATTR                9 (setdefault + NULL|self)
-12012:                CHECK_EXC_MATCH
-12173:               LOAD_ATTR               18 (checked)
-12324:              LOAD_ATTR               14 (checked)
-12338:Disassembly of <code object check_all at 0x00000268F8932DB0, file "boomauto\gui.py", line 300>:
-12367:               LOAD_ATTR                6 (checked)
-12376:               STORE_ATTR               3 (checked)
-12937:                CHECK_EXC_MATCH
-12955:                CHECK_EXC_MATCH
-12973:                CHECK_EXC_MATCH
-13129:                CHECK_EXC_MATCH
-13219:                STORE_ATTR              10 (default_cfg)
-13248:                CHECK_EXC_MATCH
-13374:                CHECK_EXC_MATCH
-13449:Disassembly of <code object start_checked at 0x00000268F8CD19B0, file "boomauto\gui.py", line 428>:
-13453:              LOAD_ATTR                0 (checked)
-13472:              LOAD_ATTR                0 (checked)
-13484:              LOAD_ATTR                0 (checked)
-13509:Disassembly of <code object stop_checked at 0x00000268F8932F70, file "boomauto\gui.py", line 438>:
-13513:              LOAD_ATTR                0 (checked)
-13530:              LOAD_ATTR                0 (checked)
-13815:                CHECK_EXC_MATCH
-14016:                CHECK_EXC_MATCH
-14033:                CHECK_EXC_MATCH
-14353:                LOAD_ATTR               21 (check + NULL|self)
-14494:                CHECK_EXC_MATCH
-14706:                LOAD_ATTR               55 (check + NULL|self)
-14758:                LOAD_ATTR               69 (trial_check + NULL|self)
-14888:                CHECK_EXC_MATCH
-15091:               CHECK_EXC_MATCH
-15198:                CHECK_EXC_MATCH
-15283:               CHECK_EXC_MATCH
-15439:                CHECK_EXC_MATCH
-15571:              LOAD_CONST               4 (('code', 'expires', 'fresh', 'key', 'kind', 'msg', 'ok', 'recheck', 'server_now', 't_mono', 'valid_until'))
-15622:              LOAD_CONST               5 ('expires')
-15625:              STORE_ATTR               7 (expires)
-15647:              LOAD_CONST               7 ('recheck')
-15658:              STORE_ATTR              12 (recheck)
-15677:              LOAD_CONST              10 ('ttl')
-15687:              STORE_FAST               3 (ttl)
-15690:              LOAD_ATTR               14 (expires)
-15696:              LOAD_FAST_BORROW         3 (ttl)
-15701:              LOAD_ATTR               14 (expires)
-15708:              STORE_FAST               3 (ttl)
-15710:111   L4:     LOAD_FAST_BORROW_LOAD_FAST_BORROW 35 (t_mono, ttl)
-15721:              LOAD_ATTR                0 (expires)
-15733:              LOAD_ATTR                0 (expires)
-15784:              LOAD_ATTR                8 (expires)
-15902:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-15912:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-15916:              LOAD_CONST               4 (<code object _call at 0x00000165C4344140, file "boomauto\license.py", line 198>)
-15918:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-15919:              STORE_NAME               7 (_call)
-15921:226           LOAD_CONST               5 (<code object _post at 0x00000165C43199E0, file "boomauto\license.py", line 226>)
-15923:              STORE_NAME               8 (_post)
-15925:237           LOAD_CONST               6 (<code object update_info at 0x00000165C3F87480, file "boomauto\license.py", line 237>)
-15927:              STORE_NAME               9 (update_info)
-15929:246           LOAD_CONST               7 (<code object check at 0x00000165C41D9570, file "boomauto\license.py", line 246>)
-15931:              STORE_NAME              10 (check)
-16022:                STORE_ATTR               7 (check_hostname)
-16106:                CHECK_EXC_MATCH
-16312:                CHECK_EXC_MATCH
-16345:                CHECK_EXC_MATCH
-16418:Disassembly of <code object _call at 0x00000165C4344140, file "boomauto\license.py", line 198>:
-16570:                CHECK_EXC_MATCH
-16610:                CHECK_EXC_MATCH
-16641:Disassembly of <code object _post at 0x00000165C43199E0, file "boomauto\license.py", line 226>:
-16680:              LOAD_ATTR               17 (_call + NULL|self)
-16710:Disassembly of <code object update_info at 0x00000165C3F87480, file "boomauto\license.py", line 237>:
-16721:              LOAD_ATTR                5 (_call + NULL|self)
-16763:Disassembly of <code object check at 0x00000165C41D9570, file "boomauto\license.py", line 246>:
-16767:              LOAD_ATTR                1 (_post + NULL|self)
-16783:              LOAD_ATTR                1 (_post + NULL|self)
-16800:              LOAD_ATTR                5 (_call + NULL|self)
-16833:               SET_FUNCTION_ATTRIBUTE   1 (defaults)
-16948:                LOAD_ATTR               10 (recheck)
-16982:                LOAD_ATTR               10 (recheck)
-17006:                LOAD_ATTR               27 (check + NULL|self)
-17084:                CHECK_EXC_MATCH
-17170:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-17187:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-17197:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-17805:                CHECK_EXC_MATCH
-17829:                CHECK_EXC_MATCH
-18042:               LOAD_ATTR                3 (check + NULL|self)
-18437:              LOAD_CONST               7 (('default_factory',))
-18448:              LOAD_CONST               7 (('default_factory',))
-18459:              LOAD_CONST               7 (('default_factory',))
-18815:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-18821:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-18835:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-18873:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-18983:               CHECK_EXC_MATCH
-19712:                CHECK_EXC_MATCH
-20313:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-20330:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-20344:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-20825:               CHECK_EXC_MATCH
-20898:              LOAD_ATTR               10 (check)
-21016:   1           LOAD_CONST               0 ('Key bản quyền OFFLINE (không cần máy chủ).\n\nKey = dữ liệu (loại key, ngày cấp, ngày hết hạn, mã máy) + chữ ký Ed25519 của người bán.\nAuto chỉ chứa khóa CÔNG KHAI (offline_config.PUBKEY) nên chỉ kiểm tra được, không tự tạo được key.\nKhóa BÍ MẬT nằm ở tools/offline_keys/offline_secret.key - chỉ người bán giữ, dùng với BoomKeyGen.\n\nĐịnh dạng: "BOSS-" + base32(payload 24 byte + chữ ký 64 byte), chia nhóm 6 ký tự.\npayload: magic \'BK\' | ver 1 | kind 1 | issued u32 | expires u32 (0 = vĩnh viễn) | hwid 12 byte (sha256 mã máy)\n')
-21128:               SET_FUNCTION_ATTRIBUTE   1 (defaults)
-21144:               LOAD_CONST              22 (<code object check at 0x000001ED16D89060, file "boomauto\offline_license.py", line 93>)
-21146:               SET_FUNCTION_ATTRIBUTE   1 (defaults)
-21147:               STORE_NAME              28 (check)
-21172:               SET_FUNCTION_ATTRIBUTE   1 (defaults)
-21210:               LOAD_CONST              38 (<code object trial_check at 0x000001ED16CC8230, file "boomauto\offline_license.py", line 247>)
-21212:               SET_FUNCTION_ATTRIBUTE   1 (defaults)
-21213:               STORE_NAME              44 (trial_check)
-21230:               CHECK_EXC_MATCH
-21352:       L3:     STORE_FAST               6 (expires)
-21361:               LOAD_FAST_BORROW         6 (expires)
-21453:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-21459:              LOAD_CONST               3 (('expires', 'issued', 'key', 'kind', 'msg', 'ok'))
-21478:              LOAD_FAST_BORROW         6 (expires)
-21485:              STORE_ATTR               5 (expires)
-21513:              LOAD_ATTR               10 (expires)
-21551:              LOAD_ATTR               10 (expires)
-21576:              LOAD_ATTR               10 (expires)
-21726:               CHECK_EXC_MATCH
-21745:Disassembly of <code object check at 0x000001ED16D89060, file "boomauto\offline_license.py", line 93>:
-21814:               STORE_FAST              11 (expires)
-21910:               LOAD_FAST_BORROW_LOAD_FAST_BORROW 59 (now, expires)
-21925:               LOAD_FAST_BORROW        11 (expires)
-21933:               LOAD_FAST_BORROW_LOAD_FAST_BORROW 171 (issued, expires)
-21942:               LOAD_FAST_BORROW_LOAD_FAST_BORROW 171 (issued, expires)
-22030:                CHECK_EXC_MATCH
-22544:                CHECK_EXC_MATCH
-22578:                CHECK_EXC_MATCH
-22594:                CHECK_EXC_MATCH
-22789:                CHECK_EXC_MATCH
-22822:                CHECK_EXC_MATCH
-22853:Disassembly of <code object trial_check at 0x000001ED16CC8230, file "boomauto\offline_license.py", line 247>:
-22915:              LOAD_CONST               4 (('kind', 'issued', 'expires'))
-22948:               SET_FUNCTION_ATTRIBUTE   1 (defaults)
-22958:               LOAD_CONST               6 (('checker', 'interval', 'on_invalid', 'reason', 'result', 'stop_event'))
-22992: 268           LOAD_FAST                4 (checker)
-23004:               STORE_ATTR               5 (checker)
-23023:               LOAD_GLOBAL              1 (check + NULL)
-23043:              LOAD_ATTR                3 (checker + NULL|self)
-23066:              LOAD_ATTR                9 (checker + NULL|self)
-23219:              STORE_NAME              36 (HOOK_CALL)
-23329:               SET_FUNCTION_ATTRIBUTE   1 (defaults)
-23363:               SET_FUNCTION_ATTRIBUTE   1 (defaults)
-23367:               LOAD_CONST              16 (<code object check_update at 0x0000020FB05C7280, file "boomauto\online.py", line 107>)
-23369:               SET_FUNCTION_ATTRIBUTE   1 (defaults)
-23370:               STORE_NAME              24 (check_update)
-23377:               CHECK_EXC_MATCH
-23526:                CHECK_EXC_MATCH
-23697:                CHECK_EXC_MATCH
-24017:                CHECK_EXC_MATCH
-24038:Disassembly of <code object check_update at 0x0000020FB05C7280, file "boomauto\online.py", line 107>:
-24054:              LOAD_ATTR                3 (update_info + NULL|self)
-24188:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-24205:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-24219:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-24706:               CHECK_EXC_MATCH
-24859:                LOAD_ATTR                3 (check + NULL|self)
-24872:                CHECK_EXC_MATCH
-24896:                CHECK_EXC_MATCH
-25213: 46           LOAD_CONST              15 (<code object default_rules at 0x000001F0EA736310, file "boomauto\shop.py", line 46>)
-25215:              STORE_NAME              15 (default_rules)
-25221: 59           LOAD_CONST              17 (<code object default_slots at 0x000001F0EA768730, file "boomauto\shop.py", line 59>)
-25223:              STORE_NAME              17 (default_slots)
-25339:Disassembly of <code object default_rules at 0x000001F0EA736310, file "boomauto\shop.py", line 46>:
-25433:  54           LOAD_GLOBAL              1 (default_rules + NULL)
-25487:Disassembly of <code object default_slots at 0x000001F0EA768730, file "boomauto\shop.py", line 59>:
-25515:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-25521:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-25527:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-25533:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-25543:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-25557:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-25598:               CHECK_EXC_MATCH
-26614: 183           LOAD_FAST_BORROW         3 (check_slots)
-26822:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-26967:                CHECK_EXC_MATCH
-27133:                CHECK_EXC_MATCH
-27212:                CHECK_EXC_MATCH
-27336:                CHECK_EXC_MATCH
-27354:                CHECK_EXC_MATCH
-27412:               CHECK_EXC_MATCH
-27513:               CHECK_EXC_MATCH
-27603:147           LOAD_CONST               3 (<code object _check at 0x000002C66C032AA0, file "boomauto\updater.py", line 147>)
-27605:              STORE_NAME               6 (_check)
-27622:              SET_FUNCTION_ATTRIBUTE   1 (defaults)
-27677:              LOAD_ATTR                4 (_check)
-27687:Disassembly of <code object _check at 0x000002C66C032AA0, file "boomauto\updater.py", line 147>:
-27693:                LOAD_ATTR                2 (check_update)
-27730:                CHECK_EXC_MATCH
-27756:                CHECK_EXC_MATCH
-28294:                CHECK_EXC_MATCH
-28312:                CHECK_EXC_MATCH
-28662:                CHECK_EXC_MATCH
-28705:                CHECK_EXC_MATCH
-28749:                CHECK_EXC_MATCH
-28766:                CHECK_EXC_MATCH
-28870: 281    L4:     LOAD_FAST_CHECK          7 (h)
-28997:                CHECK_EXC_MATCH
-29141:                CHECK_EXC_MATCH
-29175:                CHECK_EXC_MATCH
+C:\Users\Admin\Desktop\TESST BOOOM\output_9146020\PYZ.pyz_extract\boomauto>powershell -NoProfile -Command "$a=Get-Content 'ALL_MODULES.txt'; $a[15890..16080]; $a[16400..16640]"
+135           RESUME                   0
+              LOAD_NAME                0 (__name__)
+              STORE_NAME               1 (__module__)
+              LOAD_CONST               0 ('LicenseClient')
+              STORE_NAME               2 (__qualname__)
+              LOAD_SMALL_INT         135
+              STORE_NAME               3 (__firstlineno__)
+
+136           LOAD_CONST              11 ((None, None, None, 10, 'BoomAutoClaude', ''))
+              LOAD_CONST               1 (<code object __init__ at 0x00000165C431B9A0, file "boomauto\license.py", line 136>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME               4 (__init__)
+
+144           LOAD_CONST               2 (<code object _connect at 0x00000165C43195A0, file "boomauto\license.py", line 144>)
+              MAKE_FUNCTION
+              STORE_NAME               5 (_connect)
+
+162           LOAD_CONST              12 ((None, None))
+              LOAD_CONST               3 (<code object download at 0x00000165C4359D80, file "boomauto\license.py", line 162>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME               6 (download)
+
+198           LOAD_CONST              12 ((None, None))
+              LOAD_CONST               4 (<code object _call at 0x00000165C4344140, file "boomauto\license.py", line 198>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME               7 (_call)
+
+226           LOAD_CONST               5 (<code object _post at 0x00000165C43199E0, file "boomauto\license.py", line 226>)
+              MAKE_FUNCTION
+              STORE_NAME               8 (_post)
+
+237           LOAD_CONST               6 (<code object update_info at 0x00000165C3F87480, file "boomauto\license.py", line 237>)
+              MAKE_FUNCTION
+              STORE_NAME               9 (update_info)
+
+246           LOAD_CONST               7 (<code object check at 0x00000165C41D9570, file "boomauto\license.py", line 246>)
+              MAKE_FUNCTION
+              STORE_NAME              10 (check)
+
+249           LOAD_CONST               8 (<code object trial at 0x00000165C4240C30, file "boomauto\license.py", line 249>)
+              MAKE_FUNCTION
+              STORE_NAME              11 (trial)
+
+252           LOAD_CONST               9 (<code object info at 0x00000165C41D8F30, file "boomauto\license.py", line 252>)
+              MAKE_FUNCTION
+              STORE_NAME              12 (info)
+              LOAD_CONST              10 (('app', 'pin', 'pub', 'server', 'timeout', 'ver'))
+              STORE_NAME              13 (__static_attributes__)
+              LOAD_COMMON_CONSTANT     7 (None)
+              RETURN_VALUE
+
+Disassembly of <code object __init__ at 0x00000165C431B9A0, file "boomauto\license.py", line 136>:
+136           RESUME                   0
+
+137           LOAD_FAST                1 (server)
+              COPY                     1
+              TO_BOOL
+              POP_JUMP_IF_TRUE        17 (to L1)
+              NOT_TAKEN
+              POP_TOP
+              LOAD_GLOBAL              0 (LC)
+              LOAD_ATTR                2 (SERVER)
+      L1:     LOAD_FAST_BORROW         0 (self)
+              STORE_ATTR               2 (server)
+
+138           LOAD_GLOBAL              6 (bytes)
+              LOAD_ATTR                9 (fromhex + NULL|self)
+              LOAD_FAST                2 (pubkey_hex)
+              COPY                     1
+              TO_BOOL
+              POP_JUMP_IF_TRUE        17 (to L2)
+              NOT_TAKEN
+              POP_TOP
+              LOAD_GLOBAL              0 (LC)
+              LOAD_ATTR               10 (PUBKEY)
+      L2:     CALL                     1
+              LOAD_FAST_BORROW         0 (self)
+              STORE_ATTR               6 (pub)
+
+139           LOAD_FAST                3 (cert_sha256)
+              COPY                     1
+              TO_BOOL
+              POP_JUMP_IF_TRUE        17 (to L3)
+              NOT_TAKEN
+              POP_TOP
+              LOAD_GLOBAL              0 (LC)
+              LOAD_ATTR               14 (CERT_SHA256)
+      L3:     LOAD_ATTR               17 (lower + NULL|self)
+              CALL                     0
+              LOAD_ATTR               19 (replace + NULL|self)
+              LOAD_CONST               0 (':')
+              LOAD_COMMON_CONSTANT     8 ('')
+              CALL                     2
+              LOAD_FAST_BORROW         0 (self)
+              STORE_ATTR              10 (pin)
+
+140           LOAD_FAST_BORROW_LOAD_FAST_BORROW 64 (timeout, self)
+              STORE_ATTR              11 (timeout)
+
+141           LOAD_FAST_BORROW_LOAD_FAST_BORROW 80 (app, self)
+              STORE_ATTR              12 (app)
+
+142           LOAD_FAST_BORROW_LOAD_FAST_BORROW 96 (ver, self)
+              STORE_ATTR              13 (ver)
+              LOAD_COMMON_CONSTANT     7 (None)
+              RETURN_VALUE
+
+Disassembly of <code object _connect at 0x00000165C43195A0, file "boomauto\license.py", line 144>:
+ 144            RESUME                   0
+
+ 145            LOAD_GLOBAL              0 (urllib)
+                LOAD_ATTR                2 (parse)
+                LOAD_ATTR                5 (urlsplit + NULL|self)
+                LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR                6 (server)
+                CALL                     1
+                STORE_FAST               1 (u)
+
+ 146            LOAD_GLOBAL              8 (ssl)
+                LOAD_ATTR               10 (SSLContext)
+                PUSH_NULL
+                LOAD_GLOBAL              8 (ssl)
+                LOAD_ATTR               12 (PROTOCOL_TLS_CLIENT)
+                CALL                     1
+                STORE_FAST               2 (ctx)
+
+ 147            LOAD_COMMON_CONSTANT    10 (False)
+                LOAD_FAST_BORROW         2 (ctx)
+                STORE_ATTR               7 (check_hostname)
+
+ 148            LOAD_GLOBAL              8 (ssl)
+                LOAD_ATTR               16 (CERT_NONE)
+                LOAD_FAST_BORROW         2 (ctx)
+                STORE_ATTR               9 (verify_mode)
+
+ 149            LOAD_GLOBAL              8 (ssl)
+                LOAD_ATTR               20 (TLSVersion)
+                LOAD_ATTR               22 (TLSv1_2)
+                LOAD_FAST_BORROW         2 (ctx)
+                STORE_ATTR              12 (minimum_version)
+
+ 150            LOAD_GLOBAL             26 (http)
+                LOAD_ATTR               28 (client)
+                LOAD_ATTR               31 (HTTPSConnection + NULL|self)
+                LOAD_FAST_BORROW         1 (u)
+                LOAD_ATTR               32 (hostname)
+                LOAD_FAST_BORROW         1 (u)
+                LOAD_ATTR               34 (port)
+                COPY                     1
+                TO_BOOL
+                POP_JUMP_IF_TRUE         3 (to L1)
+                NOT_TAKEN
+                POP_TOP
+                LOAD_CONST               1 (443)
+        L1:     LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR               36 (timeout)
+                LOAD_FAST_BORROW         2 (ctx)
+                LOAD_CONST               2 (('timeout', 'context'))
+                CALL_KW                  4
+                STORE_FAST               3 (conn)
+
+ 151            NOP
+
+ 152    L2:     LOAD_FAST_BORROW         3 (conn)
+                LOAD_ATTR               39 (connect + NULL|self)
+                CALL                     0
+                POP_TOP
+
+ 156    L3:     LOAD_FAST_BORROW         3 (conn)
+                LOAD_ATTR               52 (sock)
+                LOAD_ATTR               55 (getpeercert + NULL|self)
+                LOAD_COMMON_CONSTANT     9 (True)
+                LOAD_CONST               5 (('binary_form',))
+                CALL_KW                  1
+                STORE_FAST               5 (der)
+
+ 157            LOAD_FAST_BORROW         5 (der)
+                TO_BOOL
+                POP_JUMP_IF_FALSE       52 (to L4)
+                NOT_TAKEN
+                LOAD_GLOBAL             56 (hashlib)
+                LOAD_ATTR               58 (sha256)
+                PUSH_NULL
+                LOAD_FAST_BORROW         5 (der)
+                CALL                     1
+                LOAD_ATTR               61 (hexdigest + NULL|self)
+                CALL                     0
+                LOAD_FAST_BORROW         0 (self)
+  L2 to L4 -> L29 [0]
+  L4 to L6 -> L25 [2] lasti
+  L7 to L8 -> L20 [2]
+  L8 to L12 -> L25 [2] lasti
+  L12 to L13 -> L29 [0]
+  L15 to L16 -> L19 [1] lasti
+  L16 to L17 -> L17 [1] lasti
+  L17 to L19 -> L19 [1] lasti
+  L19 to L20 -> L29 [0]
+  L20 to L21 -> L24 [3] lasti
+  L21 to L22 -> L22 [3] lasti
+  L22 to L24 -> L24 [3] lasti
+  L24 to L25 -> L25 [2] lasti
+  L25 to L27 -> L28 [4] lasti
+  L27 to L29 -> L29 [0]
+  L29 to L30 -> L30 [1] lasti
+
+Disassembly of <code object _call at 0x00000165C4344140, file "boomauto\license.py", line 198>:
+ 198            RESUME                   0
+
+ 199            LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR                1 (_connect + NULL|self)
+                CALL                     0
+                STORE_FAST               5 (conn)
+
+ 200            NOP
+
+ 201    L1:     LOAD_FAST_BORROW         3 (body)
+                POP_JUMP_IF_NONE        38 (to L2)
+                NOT_TAKEN
+                LOAD_GLOBAL              2 (json)
+                LOAD_ATTR                4 (dumps)
+                PUSH_NULL
+                LOAD_FAST_BORROW         3 (body)
+                CALL                     1
+                LOAD_ATTR                7 (encode + NULL|self)
+                LOAD_CONST               1 ('utf-8')
+                CALL                     1
+                JUMP_FORWARD             1 (to L3)
+        L2:     LOAD_COMMON_CONSTANT     7 (None)
+        L3:     STORE_FAST               6 (data)
+
+ 202            LOAD_FAST_BORROW         6 (data)
+                TO_BOOL
+                POP_JUMP_IF_FALSE        5 (to L4)
+                NOT_TAKEN
+                LOAD_CONST               2 ('Content-Type')
+                LOAD_CONST               3 ('application/json')
+                BUILD_MAP                1
+                JUMP_FORWARD             1 (to L5)
+        L4:     BUILD_MAP                0
+        L5:     STORE_FAST               7 (headers)
+
+ 203    L6:     NOP
+
+ 204    L7:     LOAD_FAST_BORROW         5 (conn)
+                LOAD_ATTR                9 (request + NULL|self)
+                LOAD_FAST_BORROW_LOAD_FAST_BORROW 18 (method, path)
+                LOAD_FAST_BORROW_LOAD_FAST_BORROW 103 (data, headers)
+                LOAD_CONST               4 (('body', 'headers'))
+                CALL_KW                  4
+                POP_TOP
+
+ 205            LOAD_FAST_BORROW         5 (conn)
+                LOAD_ATTR               11 (getresponse + NULL|self)
+                CALL                     0
+                STORE_FAST               8 (resp)
+
+ 206            LOAD_FAST_BORROW         8 (resp)
+                LOAD_ATTR               13 (read + NULL|self)
+                LOAD_CONST               5 (65536)
+                CALL                     1
+                STORE_FAST               9 (raw)
+        L8:     NOP
+
+ 210            LOAD_FAST_BORROW         5 (conn)
+                LOAD_ATTR               29 (close + NULL|self)
+                CALL                     0
+                POP_TOP
+
+ 211            LOAD_FAST_BORROW         8 (resp)
+                LOAD_ATTR               30 (status)
+                LOAD_CONST               8 (429)
+                COMPARE_OP              88 (bool(==))
+                POP_JUMP_IF_FALSE       12 (to L9)
+                NOT_TAKEN
+
+ 212            LOAD_GLOBAL             23 (LicenseError + NULL)
+                LOAD_CONST               9 ('Máy chủ key đang bận, thử lại sau.')
+                CALL                     1
+                RAISE_VARARGS            1
+
+ 213    L9:     NOP
+
+ 214   L10:     LOAD_GLOBAL              2 (json)
+                LOAD_ATTR               32 (loads)
+                PUSH_NULL
+                LOAD_FAST_BORROW         9 (raw)
+                CALL                     1
+                STORE_FAST              11 (env)
+
+ 215            LOAD_GLOBAL             34 (base64)
+                LOAD_ATTR               36 (b64decode)
+                PUSH_NULL
+                LOAD_FAST_BORROW        11 (env)
+                LOAD_CONST              10 ('p')
+                BINARY_OP               26 ([])
+                CALL                     1
+                STORE_FAST              12 (payload)
+
+ 216            LOAD_GLOBAL             34 (base64)
+                LOAD_ATTR               36 (b64decode)
+                PUSH_NULL
+                LOAD_FAST_BORROW        11 (env)
+                LOAD_CONST              11 ('s')
+                BINARY_OP               26 ([])
+                CALL                     1
+                STORE_FAST              13 (sig)
+
+ 219   L11:     LOAD_GLOBAL             40 (ed25519)
+                LOAD_ATTR               42 (verify)
+                PUSH_NULL
+                LOAD_FAST_BORROW         0 (self)
+                LOAD_ATTR               44 (pub)
+                LOAD_FAST_BORROW_LOAD_FAST_BORROW 205 (payload, sig)
+                CALL                     3
+                TO_BOOL
+                POP_JUMP_IF_TRUE        12 (to L12)
+                NOT_TAKEN
+
+ 220            LOAD_GLOBAL             23 (LicenseError + NULL)
+                LOAD_CONST              13 ('Chữ ký phản hồi không hợp lệ - có thể kết nối bị giả mạo.')
+                CALL                     1
+                RAISE_VARARGS            1
+
+ 221   L12:     LOAD_GLOBAL              2 (json)
+                LOAD_ATTR               32 (loads)
+                PUSH_NULL
+                LOAD_FAST_BORROW        12 (payload)
+                CALL                     1
+                STORE_FAST              14 (p)
+
+ 222            LOAD_FAST_BORROW         4 (nonce)
+                POP_JUMP_IF_NONE        34 (to L13)
+                NOT_TAKEN
+                LOAD_FAST_BORROW        14 (p)
+                LOAD_ATTR               47 (get + NULL|self)
+                LOAD_CONST              14 ('nonce')
+                CALL                     1
+                LOAD_FAST_BORROW         4 (nonce)
+                COMPARE_OP             119 (bool(!=))
+                POP_JUMP_IF_FALSE       12 (to L13)
+                NOT_TAKEN
+
+ 223            LOAD_GLOBAL             23 (LicenseError + NULL)
+                LOAD_CONST              15 ('Phản hồi máy chủ key không khớp yêu cầu (nonce).')
+                CALL                     1
+                RAISE_VARARGS            1
+
+ 224   L13:     LOAD_FAST_BORROW        14 (p)
+                RETURN_VALUE
+
+  --   L14:     PUSH_EXC_INFO
+
+ 207            LOAD_GLOBAL             14 (OSError)
+                LOAD_GLOBAL             16 (http)
+                LOAD_ATTR               18 (client)
+                LOAD_ATTR               20 (HTTPException)
+                BUILD_TUPLE              2
+                CHECK_EXC_MATCH
+                POP_JUMP_IF_FALSE       41 (to L17)
+                NOT_TAKEN
+                STORE_FAST              10 (e)
+
+ 208   L15:     LOAD_GLOBAL             23 (LicenseError + NULL)
+                LOAD_CONST               6 ('Mất kết nối máy chủ key (')
+                LOAD_FAST               10 (e)
+                LOAD_ATTR               24 (__class__)
+                LOAD_ATTR               26 (__name__)
+                FORMAT_SIMPLE
+                LOAD_CONST               7 (').')
+                BUILD_STRING             3
+                CALL                     1
+                RAISE_VARARGS            1
+
+  --   L16:     LOAD_COMMON_CONSTANT     7 (None)
+                STORE_FAST              10 (e)
+                DELETE_FAST             10 (e)
+                RERAISE                  1
+
+ 207   L17:     RERAISE                  0
+
+  --   L18:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+       L19:     PUSH_EXC_INFO
+
+ 210            LOAD_FAST                5 (conn)
+                LOAD_ATTR               29 (close + NULL|self)
+                CALL                     0
+                POP_TOP
+                RERAISE                  0
+
+  --   L20:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+       L21:     PUSH_EXC_INFO
+
+ 217            LOAD_GLOBAL             38 (Exception)
+                CHECK_EXC_MATCH
+                POP_JUMP_IF_FALSE       27 (to L22)
+                NOT_TAKEN
+                POP_TOP
+
+ 218            LOAD_GLOBAL             23 (LicenseError + NULL)
+                LOAD_CONST              12 ('Phản hồi máy chủ key không hợp lệ (HTTP ')
+                LOAD_FAST                8 (resp)
+                LOAD_ATTR               30 (status)
+                FORMAT_SIMPLE
+                LOAD_CONST               7 (').')
+                BUILD_STRING             3
+                CALL                     1
+                RAISE_VARARGS            1
+
+ 217   L22:     RERAISE                  0
+
+  --   L23:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+ExceptionTable:
+  L1 to L6 -> L19 [0]
+  L7 to L8 -> L14 [0]
+  L10 to L11 -> L21 [0]
+  L14 to L15 -> L18 [1] lasti
+  L15 to L16 -> L16 [1] lasti
+  L16 to L18 -> L18 [1] lasti
+  L18 to L19 -> L19 [0]
+  L19 to L20 -> L20 [1] lasti
+  L21 to L23 -> L23 [1] lasti
+
+Disassembly of <code object _post at 0x00000165C43199E0, file "boomauto\license.py", line 226>:
